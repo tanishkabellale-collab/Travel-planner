@@ -1,0 +1,5 @@
+{
+  "name": "Expert Travel Planner",
+  "description": "Generate detailed, structured day-wise travel itineraries based on destination, duration, and budget.",
+  "requestFramePermissions": []
+}
